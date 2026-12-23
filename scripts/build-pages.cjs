@@ -58,9 +58,9 @@ function render(slug, tokens) {
     }
   });
 
-  const nav = Object.entries(sections).map(([name, label]) =>
+  const nav = ['<a href="/entrepreneurship/"' + (slug === 'index' ? ' aria-current="page"' : '') + '>Home</a>', ...Object.entries(sections).map(([name, label]) =>
     '<a href="' + name + '.html"' + (name === slug ? ' aria-current="page"' : '') + '>' + html(label) + '</a>',
-  ).join('\n');
+  )].join('\n');
   const toc = headings.length ? '<details class="contents" open><summary>On this page</summary>'
     + '<nav aria-label="On this page"><ul>' + headings.map(({ id, heading, level }) =>
       '<li class="level-' + level + '"><a href="#' + id + '">' + html(heading) + '</a></li>',
