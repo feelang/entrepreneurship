@@ -1,6 +1,6 @@
 # Business Dictionary
 
-A growing glossary of business concepts encountered while reading *The Business Book*, with practical examples.
+A growing glossary of business concepts encountered through business and product management reading, with practical examples.
 
 ## Business Plan
 
@@ -32,6 +32,25 @@ Effective content marketing requires planning before production and evaluation a
 6. **Content Amplification:** Encourage conversations around the content and expand its reach through influencers and advocates.
 7. **Content Marketing Evaluation:** Measure campaign performance and assess whether the original objectives have been achieved.
 8. **Content Marketing Improvement:** Use the results to refine themes, improve content quality, and optimize distribution and amplification.
+
+## Customer Interviews
+
+**客户访谈**
+
+A product discovery technique for understanding customers' problems, current behaviors, and working or living environments through direct conversations. The goal is to learn quickly with an open mind and be willing to revise assumptions when the evidence challenges them.
+
+**Example:** A language-learning startup interviews its target learners about how they studied Japanese over the past week, what tools they used, and where they struggled to maintain a study routine.
+
+### Eight Guidelines for Effective Customer Interviews
+
+1. **Frequency:** Establish a regular interview schedule, with at least two to three hours of customer interviews every week.
+2. **Purpose:** Approach each conversation with genuine curiosity. Seek understanding rather than trying to prove a particular hypothesis.
+3. **Recruiting Users and Customers:** Focus primarily on people in the intended target market and ask for about an hour of their time.
+4. **Location:** Whenever possible, meet customers in their natural environment to observe how they work or live. A convenient meeting place or video call is also useful.
+5. **Preparation:** Identify the problem you believe the customer has and consider what evidence would confirm or contradict your assumption.
+6. **Who Should Attend:** Ideally, bring a product manager, a product designer, and an engineer from the team, rotating engineers among those interested. The designer leads the conversation, the product manager takes notes, and the engineer observes.
+7. **Interview:** Keep the conversation natural and informal. Ask open-ended questions and focus on what customers actually do today, including specific past experiences.
+8. **Afterward:** Debrief with the team, compare observations and lessons, and follow through on any promises made to the customer.
 
 ## SWOT Analysis
 
