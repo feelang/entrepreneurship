@@ -1,6 +1,10 @@
-# Business
+# The Business Book
 
 Quotes and topics on starting, growing, and running a business.
+
+[Business Dictionary →](business-dict.md)
+
+Explore business concepts and terminology from the book.
 
 ## START SMALL, THINK BIG
 

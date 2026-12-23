@@ -38,6 +38,16 @@ article h2 { font-size: 1.7rem; margin: 2.5rem 0 .75rem; padding-top: 1.2rem; bo
 article h3 { font-size: 1.25rem; margin: 1.6rem 0 .35rem; }
 article h4 { font-size: 1.075rem; margin: 1.25rem 0 .35rem; }
 article p { margin: .55rem 0 1rem; }
+article a[href="business-dict.html"] {
+  display: inline-block;
+  padding: .65rem 1.1rem;
+  border-radius: .4rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+article a[href="business-dict.html"]:hover { background: #004d3c; }
 article h3 + p, article h4 + ol { margin-top: .4rem; }
 article img { display: block; width: auto; height: auto; max-width: min(100%, 32rem); }
 article [id] { scroll-margin-top: 1rem; }

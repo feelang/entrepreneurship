@@ -8,11 +8,12 @@ const sections = {
   biases: 'Cognitive Biases',
   habits: 'The 7 Habits',
   principles: 'Principles',
-  business: 'Business',
+  'the-business-book': 'The Business Book',
 };
+const pages = ['index', ...Object.keys(sections), 'business-dict'];
 const md = new MarkdownIt();
 const html = md.utils.escapeHtml;
-const library = 'Self Discipline Toolbox';
+const library = "Entrepreneur's Toolkit";
 const imagePrefix = 'assets/';
 
 fs.mkdirSync(path.join(out, 'assets'), { recursive: true });
@@ -39,8 +40,8 @@ function render(slug, tokens) {
     }
     for (const child of token.children || []) {
       if (child.type === 'link_open') {
-        const link = /^([a-z]+)\.md(#[^\s]*)?$/.exec(child.attrGet('href'));
-        if (link && Object.hasOwn(sections, link[1])) {
+        const link = /^([a-z-]+)\.md(#[^\s]*)?$/.exec(child.attrGet('href'));
+        if (link && pages.includes(link[1])) {
           child.attrSet('href', link[1] + '.html' + (link[2] || ''));
         }
       }
@@ -58,9 +59,9 @@ function render(slug, tokens) {
     }
   });
 
-  const nav = ['<a href="/entrepreneurship/"' + (slug === 'index' ? ' aria-current="page"' : '') + '>Home</a>', ...Object.entries(sections).map(([name, label]) =>
+  const nav = Object.entries(sections).map(([name, label]) =>
     '<a href="' + name + '.html"' + (name === slug ? ' aria-current="page"' : '') + '>' + html(label) + '</a>',
-  )].join('\n');
+  ).join('\n');
   const toc = headings.length ? '<details class="contents" open><summary>On this page</summary>'
     + '<nav aria-label="On this page"><ul>' + headings.map(({ id, heading, level }) =>
       '<li class="level-' + level + '"><a href="#' + id + '">' + html(heading) + '</a></li>',
@@ -78,7 +79,7 @@ function render(slug, tokens) {
     '<body id="top">',
     '<a class="skip" href="#main">Skip to content</a>',
     '<header class="site-header"><div class="shell bar">',
-    '<a class="brand" href="index.html">' + library + '</a>',
+    '<a class="brand" href="index.html">' + html(library) + '</a>',
     '<nav aria-label="Library">' + nav + '</nav>',
     '</div></header>',
     '<main class="shell layout ' + (slug === 'index' ? 'home' : 'reading') + '" id="main">',
@@ -92,7 +93,7 @@ function render(slug, tokens) {
   ].join('\n');
 }
 
-for (const slug of ['index', ...Object.keys(sections)]) {
+for (const slug of pages) {
   const input = fs.readFileSync(path.join(root, 'content', slug + '.md'), 'utf8');
   fs.writeFileSync(path.join(out, slug + '.html'), render(slug, md.parse(input, {})));
 }
